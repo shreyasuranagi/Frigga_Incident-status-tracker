@@ -67,7 +67,7 @@ Test (with the backend running): `cd backend && npm test`. It covers the lifecyc
 
 ## Demo Video
 
-![watch the demo](https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link "Click to open video")
+[watch the demo](https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link "Click to open video")
 
 
 
