@@ -69,9 +69,6 @@ Test (with the backend running): `cd backend && npm test`. It covers the lifecyc
 
 ![watch the demo](https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link "Click to open video")
 
-<p align="center" width="100%">
-<video src="https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link" width="80%" controls></video>
-</p>
 
 
 ## 8. AI development experience
