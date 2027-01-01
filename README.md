@@ -60,10 +60,14 @@ Terminal 2: `cd frontend && npm run dev`, then open http://localhost:5173
 Test (with the backend running): `cd backend && npm test`. It covers the lifecycle, 400, 404 and 409 cases. It leaves one "Test …" service behind; re-seed to clear it.
 
 
-## 7. Screenshots / demo checklist
+## 7. Screenshots
 
 ![status board and services](docs/result1.jpg)
 ![incident timeline](docs/result2.jpg)
+
+## Demo Video
+
+![demo](docs/demo.webm)
 
 ## 8. AI development experience
 The initial code was generated with Claude (Anthropic). I then used Code0 for: _describe after doing the tasks_.
