@@ -72,10 +72,10 @@ The initial code was generated with Claude (Anthropic). I then used Code0 for: _
 
 | Task / prompt | How Code0 helped | What I verified myself | Outcome |
 |---|---|---|---|
-| **UI layout:** moved "Add service" above the cards and centred it; separated the incident and filter sections | The chat, using Copilot CLI, made the changes on a separate branch | Reviewed the changes and tested the page; [add service and both filters worked] | Merged into the main branch |
-| **Feature tracing:** followed [feature name] with Functions | Showed the path across [files it listed] | Opened [files] and confirmed [what calls what] | [What you now understand] |
-| **Code graph:** inspected [file name] | Showed what it depends on and what uses it | Checked the imports in [files] | [What you learned, e.g. what a change could affect] |
-| **Security review:** "[your prompt]" | The Security Reviewer flagged missing login/authentication | Confirmed the API routes have no authentication; I already knew this | Kept as a known limitation, outside the MVP scope |
+| **UI layout:** moved "Add service" above the cards and centred it; separated the incident and filter sections | The chat, using Copilot CLI, made the changes on a separate branch | Reviewed the changes and tested the page | Merged into the main branch |
+| **Feature tracing:** followed Incident feature with Functions | Showed the path across [files it listed] | Opened files and traced | Could trace the flow of implemented features |
+| **Code graph:** inspected Incident.js | Showed what it depends on and what uses it | Checked the imports in app.js | Reviewed what would be affected for UI layout change|
+| **Security review:** | The Security Reviewer flagged missing login/authentication | Confirmed the API routes have no authentication; I already knew this | Kept as a known limitation, outside the MVP scope |
 
 ![UI changes task](docs/ui6.jpg)
 ![Feature tracing](docs/flowfront.jpg)
