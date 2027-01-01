@@ -18,11 +18,18 @@ export default function IncidentFeed({ incidents, filters, setFilters, act, onCr
   );
 
   return (
-    <section>
-      <h2>Incidents</h2>
-      <div className="row">
-        {filter('status', INCIDENT_STATUSES)}{filter('severity', SEVERITIES)}
-        <button onClick={onCreate}>Report incident</button>
+    <section className="incident-section">
+      <h2><u>Incidents</u></h2>
+      <h3>Report NEW Incident</h3>
+      <button onClick={onCreate}>Report incident</button>
+      <br></br>
+      <div className="incident-controls">
+        <div className="incident-filters">
+          <h3>Search and filter</h3>
+          <div className="row">
+            {filter('status', INCIDENT_STATUSES)}{filter('severity', SEVERITIES)}
+          </div>
+        </div>
       </div>
       {!incidents.length && <p>No incidents match.</p>}
       {incidents.map((i) => (

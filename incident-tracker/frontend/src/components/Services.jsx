@@ -15,8 +15,13 @@ export default function Services({ services, act }) {
 
   return (
     <section>
-      <h2>Services</h2>
-      {!services.length && <p>Add your first service below.</p>}
+      <h2><u>Services</u></h2>
+      {!services.length && <p>Add your first service above.</p>}
+      <form className="row service-form" onSubmit={add}>
+        {field('name', 'Service name')}{field('category', 'Category')}
+        <button>Add service</button>
+      </form>
+      <br></br>
       <div className="grid">
         {services.map((s) => (
           <article key={s._id} className={`card ${s.status}`}>
@@ -33,10 +38,6 @@ export default function Services({ services, act }) {
           </article>
         ))}
       </div>
-      <form className="row" onSubmit={add}>
-        {field('name', 'Service name')}{field('category', 'Category')}
-        <button>Add service</button>
-      </form>
     </section>
   );
 }
