@@ -67,13 +67,13 @@ Test (with the backend running): `cd backend && npm test`. It covers the lifecyc
 
 ## Demo Video
 
-![demo](docs/demo.webm)
+![demo](https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link)
 
-[!(watch the demo)(./docs/thumbnail.jpg)](https://github.com/shreyasuranagi/Frigga_Incident-status-tracker/blob/main/docs/demo.webm)
+[!(watch the demo)(./docs/thumbnail.jpg)](https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link)
 
-<video>
-<source src = "./docs/demo.webm" type="video/webm">
-</video>
+<p align="center" width="100%">
+<video src="https://drive.google.com/file/d/1B66RfyzRpQhU0ttSFqNYjZ0KTfgK8g85/view?usp=drive_link" width="80%" controls></video>
+</p>
 
 
 ## 8. AI development experience
