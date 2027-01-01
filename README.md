@@ -69,6 +69,13 @@ Test (with the backend running): `cd backend && npm test`. It covers the lifecyc
 
 ![demo](docs/demo.webm)
 
+[!(watch the demo)(./docs/thumbnail.jpg)](https://github.com/shreyasuranagi/Frigga_Incident-status-tracker/blob/main/docs/demo.webm)
+
+<video>
+<source src = "./docs/demo.webm" type="video/webm">
+</video>
+
+
 ## 8. AI development experience
 The initial code was generated with Claude (Anthropic). I then used Code0 for: _describe after doing the tasks_.
 
